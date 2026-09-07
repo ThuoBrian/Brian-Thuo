@@ -78,6 +78,15 @@ Hover-only micro-interactions: `transform: translateY(-2px)` + shadow/border-col
 
 Fixes applied: `.todo`'s color and radius now pull from `--amber` and `--radius-sm` instead of hardcoded values, so the one remaining hardcoded pair in the file is gone.
 
+## Follow-up audit — `index.html` / `assets/css/style.css`
+
+Checked against the lock above: no inline styles (everything routes through the stylesheet, which is the token source), and the decorative `rgba()` glow/glass/shadow tints plus the `2px`/`50%` radius exceptions (underline end-cap, dots/circles) are legitimate, not violations. Fixed the internal drift found:
+
+- **Type scale** — 10 rules used near-duplicate sizes between locked steps (`0.72/0.78/0.82/0.88/0.92/1.02/1.15rem`); snapped to the nearest step (`0.75/0.85/0.95/1/1.25rem`).
+- **Spacing** — 9 rules used off-scale gap/padding values (`0.15/0.4/0.45/0.8/0.9/1.2/1.6/1.75/2.5rem`); snapped to the nearest step on `0.25/0.5/0.75/1/1.25/1.5/2/3/4/6rem`.
+
+`#CBD5E1` (hardcoded gradient stop on `.hero-name`) was left as-is — a one-off gradient effect, not a palette substitute; call it out again if it gets reused elsewhere.
+
 ## Going forward
 
 Any new component/page in this project should:
