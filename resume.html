@@ -19,6 +19,8 @@
     --text-dim: #64748B;
     --border: rgba(148, 163, 184, 0.16);
     --emerald: #34D399;
+    --amber: #FBBF24;
+    --radius-sm: 6px;
     --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Arial, sans-serif;
     --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   }
@@ -48,7 +50,7 @@
     color: var(--text);
     background: var(--bg-elevated);
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: var(--radius-sm);
     padding: 0.5rem 0.9rem;
     cursor: pointer;
   }
@@ -116,9 +118,9 @@
   .todo {
     font-family: var(--font-mono);
     font-size: 0.78rem;
-    color: #FBBF24;
+    color: var(--amber);
     border: 1px dashed rgba(251, 191, 36, 0.4);
-    border-radius: 8px;
+    border-radius: var(--radius-sm);
     padding: 0.6rem 0.8rem;
     margin-top: 0.75rem;
   }
