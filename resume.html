@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Brian Gachau Thuo · Résumé</title>
-<meta name="description" content="Résumé for Brian Gachau Thuo, Rust systems engineer and IT Ops lead, Nairobi, Kenya." />
+<meta name="description" content="Résumé for Brian Gachau Thuo, IT Operations &amp; Systems Automation professional, Nairobi, Kenya." />
 <meta name="robots" content="noindex" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon.ico" sizes="any" />
@@ -145,7 +145,7 @@
   <main class="sheet">
     <header class="head">
       <h1>Brian Gachau Thuo</h1>
-      <p class="title">Rust Systems Engineer · IT Ops · Nairobi, Kenya</p>
+      <p class="title">IT Operations &amp; Systems Automation · Nairobi, Kenya</p>
       <div class="contact-row">
         <a href="mailto:thuogachau@gmail.com">thuogachau@gmail.com</a>
         <a href="https://github.com/ThuoBrian" target="_blank" rel="noopener noreferrer">github.com/ThuoBrian</a>
@@ -156,18 +156,24 @@
 
     <section>
       <h2 class="section-label">Summary</h2>
-      <p class="summary">Systems engineer and IT Ops lead building reliable backend systems and local AI tooling for teams in East Africa. Mostly Rust and Python, with a focus on local/edge AI, automation, and cloud-native infrastructure.</p>
+      <p class="summary">IT Operations and Systems Automation professional with 8+ years managing multi-site infrastructure, service desk operations, and IT security for international organizations. Cut IT costs 25% and sped up incident response 75% by combining Azure automation, Rust/Python tooling, and applied AI (LLMs, RAG).</p>
     </section>
 
     <section>
       <h2 class="section-label">Experience</h2>
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">IPA Kenya — Systems Engineer &amp; IT Ops Lead</span>
-          <span class="entry-meta"><!-- add start date --></span>
+          <span class="entry-title">Innovations for Poverty Action (IPA) — Technology Associate</span>
+          <span class="entry-meta">Apr 2022 – Present</span>
         </div>
-        <p>Designs backend systems and AI-powered tools that stay reliable under real-world operational constraints.</p>
-        <div class="todo">TODO (Brian): add exact start date, and any prior roles/employers — this section currently only reflects what's stated on the portfolio site.</div>
+        <p>Runs IT operations, security, and automation across 200+ endpoints and multiple sites. Cut IT spend 25% by renegotiating vendor contracts, cut MTTR 35% by building automated monitoring and incident-response workflows, and piloted a local LLM + RAG IT-support chatbot that reduced Level 1 ticket load 20%.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Innovations for Poverty Action (IPA) — Technology Assistant</span>
+          <span class="entry-meta">Jul 2018 – Feb 2022</span>
+        </div>
+        <p>Managed IT for distributed field offices in Busia, Kenya. Cut service desk response time 75% by redesigning escalation and ticket routing, and built a custom SQL-based inventory system reaching 100% asset audit compliance.</p>
       </div>
     </section>
 
@@ -176,38 +182,34 @@
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Laptop Inventory API</span>
-          <span class="entry-meta">2024</span>
+          <span class="entry-title">AI Service Desk Assistant</span>
         </div>
-        <p>Rust/Actix-web + Postgres asset-tracking API. Compile-time checked SQL via SQLx (no ORM); atomic transactions so unassigning a user always reverts laptop status in the same operation. Ships a server-rendered HTMX dashboard for non-technical staff.</p>
-        <div class="tags">Rust · Actix-web · PostgreSQL · SQLx · Docker</div>
+        <p>Self-hosted RAG chatbot (Ollama + ChromaDB + FastAPI) answering common L1 IT questions with sub-2-second responses, removing external AI dependency and keeping organizational data on-premise.</p>
+        <div class="tags">Python · FastAPI · Ollama · ChromaDB · RAG</div>
       </div>
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">AI Support Chatbot</span>
-          <span class="entry-meta">2024</span>
+          <span class="entry-title">Enterprise Asset Management Platform</span>
         </div>
-        <p>Local RAG IT-support assistant — Ollama, ChromaDB, FastAPI with SSE streaming. Answers questions from ingested PDFs/Word/Markdown with zero data leaving the machine and no per-query API cost.</p>
-        <div class="tags">Python · FastAPI · ChromaDB · Ollama · SSE</div>
+        <p>Concurrent Rust REST API and CLI replacing manual spreadsheet processes with an auditable, multi-site asset system, improving tracking accuracy 90% and cutting audit prep from days to hours.</p>
+        <div class="tags">Rust · Actix-web · SQLx · PostgreSQL</div>
       </div>
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Kenyan AI Financial Advisor</span>
-          <span class="entry-meta">2024</span>
+          <span class="entry-title">Log File Parser &amp; Monitoring Utility</span>
         </div>
-        <p>Clean Architecture Python service giving financial guidance using Kenya-specific instruments (M-Pesa, SACCOs, Treasury Bills, PAYE) instead of generic defaults. Hardened for public use: HTML sanitization, rate limiting, target of 80%+ test coverage.</p>
-        <div class="tags">Python · FastAPI · Pydantic · Ollama</div>
+        <p>Rust-based syslog parser detecting error patterns in real time and generating automated incident alerts, cutting log analysis time 70%.</p>
+        <div class="tags">Rust · Syslog · Log Analysis</div>
       </div>
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">PR Context Builder</span>
-          <span class="entry-meta">2024</span>
+          <span class="entry-title">Kenya Wealth AI Agent</span>
         </div>
-        <p>Rust CLI that gathers diff/commit/repo context from local Git or a GitHub PR, runs rule-based detection for migrations and test gaps, and optionally generates an LLM review briefing (OpenAI-compatible or local Ollama).</p>
-        <div class="tags">Rust · CLI · Git</div>
+        <p>AI-powered financial guidance prototype combining LLM reasoning with Kenya-specific financial and regulatory context for personalized investment and savings advice.</p>
+        <div class="tags">Python · LLM Integration · Prompt Engineering</div>
       </div>
     </section>
 
@@ -216,15 +218,15 @@
       <div class="skills-grid">
         <div>
           <h3>Languages</h3>
-          <p>Rust, Python, Go</p>
+          <p>Rust, Python, SQL, Bash, PowerShell</p>
         </div>
         <div>
-          <h3>Frameworks</h3>
-          <p>FastAPI, Actix-web, SQLx</p>
+          <h3>Cloud &amp; Infra</h3>
+          <p>Azure, Docker, Terraform, CI/CD, Active Directory</p>
         </div>
         <div>
-          <h3>Tools</h3>
-          <p>Docker, PostgreSQL, Linux, ChromaDB, Ollama</p>
+          <h3>AI &amp; Data</h3>
+          <p>LLMs, RAG, ChromaDB, PostgreSQL, Ollama, MCP</p>
         </div>
       </div>
     </section>
