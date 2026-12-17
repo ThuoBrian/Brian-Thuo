@@ -5,7 +5,7 @@
 
 ## Archetype
 
-**Dark technical / glass-panel hybrid.** Near-black void background, a single emerald accent (no rainbow of accent colors), one glassmorphic panel (the hero metric card) as the one "signature" surface treatment, monospace reserved for structural/label text (eyebrows, meta, nav email) vs. sans for reading text. Deliberately not the "near-black + single neon accent" AI-slop default in look alone — it's differentiated by the glass hero card, the pill-shaped buttons, and mono-for-labels convention, which must all travel together wherever the palette does. If a future page uses the dark+emerald palette without the glass-card/mono-label pairing, it's drifted into the generic version of this look, not this system.
+**Dark technical / glass-panel hybrid.** Near-black void background, a single emerald accent (no rainbow of accent colors), one glassmorphic panel (the hero code card, a real, linked source excerpt) as the one "signature" surface treatment, monospace reserved for structural/label text (eyebrows, meta, nav email) vs. sans for reading text. Rust-orange (`--rust`) is a *label* color, not a second brand accent: it marks Rust-specific things and nothing else. Deliberately not the "near-black + single neon accent" AI-slop default in look alone — it's differentiated by the glass hero card, the pill-shaped buttons, and mono-for-labels convention, which must all travel together wherever the palette does. If a future page uses the dark+emerald palette without the glass-card/mono-label pairing, it's drifted into the generic version of this look, not this system.
 
 This is the **existing, already-implemented** system (`assets/css/style.css`) — this doc makes it explicit so `resume.html` (and anything built next) pulls from it instead of re-deriving it.
 
@@ -27,6 +27,7 @@ Source of truth: `assets/css/style.css` `:root`. Every page's inline `<style>` m
 | `--emerald` | `#34D399` | primary accent (CTAs, section labels, links) |
 | `--emerald-dark` | `#059669` | accent pressed/deep state |
 | `--amber` | `#FBBF24` | secondary accent — used sparingly (one status dot, one semantic highlight) |
+| `--rust` | `#F97316` | Rust signal accent — **only** Rust tags (`.tag-rust`), code-card keywords, principle numbers, the résumé's role title. Contrast 7.0 / 6.4 / 6.0 : 1 on void / surface / elevated. Print equivalent `#C2410C` (5.2 : 1 on white). Never for CTAs or links — emerald stays the action color. |
 | `--border` | `rgba(148,163,184,.14)` | default hairline border |
 | `--border-strong` | `rgba(148,163,184,.24)` | emphasized border (secondary button) |
 | `--glow` | `rgba(52,211,153,.28)` | shadow glow behind primary CTA |
@@ -64,7 +65,7 @@ Scale: `0.25rem · 0.5rem · 0.75rem · 1rem · 1.25rem · 1.5rem · 2rem · 3re
 
 ### Motion
 
-Hover-only micro-interactions: `transform: translateY(-2px)` + shadow/border-color transition, `0.18–0.25s ease`. No entrance/scroll animations, no auto-playing motion. `scroll-behavior: smooth` for anchor nav is the one exception (navigation, not decoration).
+Hover-only micro-interactions: `transform: translateY(-2px)` + shadow/border-color transition, `0.18–0.25s ease`. No entrance/scroll animations, no auto-playing motion. (The hero card's float/sheen/pulse animations were removed in the senior-Rust pass: code has to stay readable. The ambient `.hero-glow` is the one remaining background motion and is disabled under `prefers-reduced-motion`.) `scroll-behavior: smooth` for anchor nav is the one exception (navigation, not decoration).
 
 ## Consistency audit — `resume.html` vs. lock (as of this pass)
 
@@ -92,3 +93,11 @@ Checked against the lock above: no inline styles (everything routes through the 
 Any new component/page in this project should:
 1. Reuse a color/size/radius from the tables above before introducing a new one.
 2. If something genuinely isn't covered (a new semantic color, a new size), extend this file explicitly and say so in the same change — don't add it silently to one page's `<style>` only.
+
+## Senior-Rust pass (Dec 2026)
+
+- Added `--rust` (see Color). Documented here per the rule above.
+- New components, all built from existing tokens: `.code-block` inside `.glass-card` (hand-rolled `.kw/.ty/.cm/.mu` spans, no highlighter library), `.project-points` (Problem / Decisions / Trade-off), `.also-built` / `.also-item`, `.principles` / `.principle`, `.tag-rust`.
+- Removed: `.card-metric`, `.metric-*`, `cardFloat`, `cardFloatTablet`, `sheen` (no longer used).
+- `resume.html`: dead `.todo` rule deleted; token block now matches `style.css` names/values (`--border` 0.14, `--border-strong` added, full font stacks); off-scale sizes snapped (`0.8→0.75`, `0.92→0.95`, `0.78→0.75`, `1.05→1`, `1.9→2rem`, `0.35/0.3/0.4→0.25/0.5rem`, `3.5/2.5→3/2rem`).
+- Section rhythm alternates: hero → work (surface) → principles (void) → about (surface) → footer (void).

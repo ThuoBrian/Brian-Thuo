@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Brian Gachau Thuo — Rust Systems Engineer, IT Ops, Nairobi</title>
+  <title id="title">Brian Gachau Thuo — Senior Rust Engineer, Nairobi</title>
   <desc id="desc">Social preview card for Brian Gachau Thuo's portfolio.</desc>
   <defs>
     <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1">
@@ -25,21 +25,21 @@
 
   <text x="80" y="252" font-family="-apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="64" fill="#F1F5F9">Brian Gachau Thuo</text>
 
-  <text x="80" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#34D399">Rust Systems Engineer · IT Ops · Nairobi</text>
+  <text x="80" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#34D399">Senior Rust Engineer · Systems &amp; Backend · Nairobi</text>
 
   <text x="80" y="356" font-family="-apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" fill="#94A3B8">
-    <tspan x="80" dy="0">I build reliable backend systems and local AI</tspan>
-    <tspan x="80" dy="36">tooling for teams in East Africa.</tspan>
+    <tspan x="80" dy="0">Rust for software that has to keep working:</tspan>
+    <tspan x="80" dy="36">cross-platform CLIs, desktop apps, backend services.</tspan>
   </text>
 
   <line x1="80" y1="486" x2="1120" y2="486" stroke="#94A3B8" stroke-opacity="0.14"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#64748B">
-    <text x="80" y="530">Rust</text>
-    <text x="160" y="530">Python</text>
-    <text x="260" y="530">Go</text>
-    <text x="310" y="530">FastAPI</text>
-    <text x="410" y="530">Actix-web</text>
+    <text x="80" y="530" fill="#F97316">Rust 2024</text>
+    <text x="210" y="530">tokio</text>
+    <text x="290" y="530">axum</text>
+    <text x="360" y="530">SQLx</text>
+    <text x="430" y="530">clippy -D warnings</text>
   </g>
 
   <text x="1120" y="530" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18"><tspan fill="#34D399">●</tspan><tspan fill="#94A3B8"> thuobrian.github.io/Brian-Thuo</tspan></text>

@@ -26,7 +26,7 @@
     <text x="24" y="266" font-size="15" fill="#F1F5F9">Nairobi, Kenya</text>
 
     <text x="24" y="296" font-size="13" fill="#64748B">FOCUS</text>
-    <text x="24" y="316" font-size="15" fill="#F1F5F9">Rust · Systems · AI Tooling</text>
+    <text x="24" y="316" font-size="15" fill="#F1F5F9">Rust · Systems · Backend</text>
   </g>
 
   <circle cx="30" cy="336" r="4" fill="#34D399"/>

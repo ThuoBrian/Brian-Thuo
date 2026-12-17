@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Model Downloader: example resumed download</title>
+  <desc id="desc">An app-style illustration: a multi-gigabyte GGUF download resumes from a partial file, then passes SHA-256 verification against the published checksum.</desc>
+  <defs>
+    <linearGradient id="md-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151D2E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="400" rx="14" fill="url(#md-bg)"/>
+  <rect x="0.5" y="0.5" width="639" height="399" rx="13.5" fill="none" stroke="#94A3B8" stroke-opacity="0.16"/>
+
+  <rect x="0" y="0" width="640" height="40" rx="14" fill="#0F172A"/>
+  <rect x="0" y="26" width="640" height="14" fill="#0F172A"/>
+  <line x1="0" y1="40" x2="640" y2="40" stroke="#94A3B8" stroke-opacity="0.14"/>
+  <circle cx="24" cy="20" r="5.5" fill="#34D399"/>
+  <circle cx="44" cy="20" r="5.5" fill="#FBBF24"/>
+  <circle cx="64" cy="20" r="5.5" fill="#64748B"/>
+  <text x="616" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">model-downloader · rust + egui</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <text x="28" y="80" fill="#F1F5F9">model-q4_k_m.gguf</text>
+    <text x="612" y="80" text-anchor="end" fill="#64748B">→ E:\models</text>
+
+    <text x="28" y="118" fill="#94A3B8">Resuming model-q4_k_m.gguf at 3.1 GB (62%)</text>
+
+    <rect x="28" y="138" width="584" height="12" rx="6" fill="#1E293B"/>
+    <rect x="28" y="138" width="584" height="12" rx="6" fill="#34D399"/>
+    <text x="28" y="176" fill="#64748B">GET … Range: bytes=3328599654-   206 Partial Content</text>
+
+    <rect x="24" y="200" width="592" height="98" rx="8" fill="#1E293B" fill-opacity="0.6" stroke="#94A3B8" stroke-opacity="0.14"/>
+    <text x="44" y="228"><tspan fill="#FBBF24">Drive</tspan><tspan fill="#94A3B8">: NTFS, room for what's left</tspan></text>
+    <text x="44" y="254"><tspan fill="#FBBF24">SHA-256</tspan><tspan fill="#94A3B8">: matches published checksum</tspan></text>
+    <text x="44" y="282" fill="#34D399">✓ Checksum OK: model-q4_k_m.gguf</text>
+
+    <text x="28" y="340" fill="#64748B">// .part file renamed only after the hash matches</text>
+    <text x="28" y="364" fill="#64748B">// re-hashing the prefix runs on spawn_blocking</text>
+  </g>
+</svg>

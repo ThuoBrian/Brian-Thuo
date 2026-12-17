@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Brian Gachau Thuo · Résumé</title>
-<meta name="description" content="Résumé for Brian Gachau Thuo, IT Operations &amp; Systems Automation professional, Nairobi, Kenya." />
+<meta name="description" content="Résumé for Brian Gachau Thuo, Senior Rust Engineer (systems and backend), Nairobi, Kenya." />
 <meta name="robots" content="noindex" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon.ico" sizes="any" />
@@ -17,12 +17,13 @@
     --text: #F1F5F9;
     --text-muted: #94A3B8;
     --text-dim: #64748B;
-    --border: rgba(148, 163, 184, 0.16);
+    --border: rgba(148, 163, 184, 0.14);
+    --border-strong: rgba(148, 163, 184, 0.24);
     --emerald: #34D399;
-    --amber: #FBBF24;
+    --rust: #F97316;
     --radius-sm: 6px;
-    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Arial, sans-serif;
-    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro", "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
   * { box-sizing: border-box; }
   body {
@@ -35,34 +36,35 @@
   .sheet {
     max-width: 780px;
     margin: 0 auto;
-    padding: 3.5rem 2.5rem 5rem;
+    padding: 3rem 2rem 4rem;
   }
   .toolbar {
     max-width: 780px;
     margin: 0 auto;
-    padding: 1rem 2.5rem 0;
+    padding: 1rem 2rem 0;
     display: flex;
     justify-content: flex-end;
   }
   .print-btn {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     color: var(--text);
     background: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: var(--radius-sm);
-    padding: 0.5rem 0.9rem;
+    padding: 0.5rem 1rem;
     cursor: pointer;
   }
-  .print-btn:hover { border-color: rgba(148,163,184,0.4); }
+  .print-btn:hover { border-color: var(--border-strong); }
 
   header.head {
     border-bottom: 1px solid var(--border);
     padding-bottom: 1.5rem;
     margin-bottom: 2rem;
   }
-  h1 { font-size: 1.9rem; margin: 0 0 0.25rem; }
-  .title { color: var(--text-muted); font-size: 1.05rem; margin: 0 0 1rem; }
+  h1 { font-size: 2rem; margin: 0 0 0.25rem; }
+  .title { color: var(--text-muted); font-size: 1rem; margin: 0 0 1rem; }
+  .title strong { color: var(--rust); font-weight: 600; }
   .contact-row {
     display: flex;
     flex-wrap: wrap;
@@ -84,7 +86,7 @@
     margin: 0 0 1rem;
   }
 
-  .summary { color: var(--text-muted); font-size: 1rem; }
+  .summary { color: var(--text-muted); font-size: 1rem; margin: 0; }
 
   .entry { margin-bottom: 1.25rem; }
   .entry-head {
@@ -95,46 +97,47 @@
     flex-wrap: wrap;
   }
   .entry-title { font-weight: 600; }
+  .entry-title a { color: inherit; text-decoration: none; }
   .entry-meta {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     color: var(--text-dim);
     white-space: nowrap;
   }
-  .entry p { margin: 0.35rem 0 0; color: var(--text-muted); font-size: 0.95rem; }
-  .entry ul { margin: 0.5rem 0 0; padding-left: 1.1rem; color: var(--text-muted); font-size: 0.92rem; }
-  .entry li { margin-bottom: 0.3rem; }
-  .entry .tags { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim); margin-top: 0.4rem; }
+  .entry p { margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.95rem; }
+  .entry ul { margin: 0.5rem 0 0; padding-left: 1.25rem; color: var(--text-muted); font-size: 0.95rem; }
+  .entry li { margin-bottom: 0.25rem; }
+  .entry code { font-family: var(--font-mono); font-size: 0.85em; color: var(--text); }
+  .entry .tags { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-dim); margin-top: 0.5rem; }
 
   .skills-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
   }
-  .skills-grid h3 { font-size: 0.85rem; margin: 0 0 0.4rem; color: var(--text); }
+  .skills-grid h3 { font-size: 0.85rem; margin: 0 0 0.5rem; color: var(--text); }
   .skills-grid p { margin: 0; color: var(--text-muted); }
 
-  .todo {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--amber);
-    border: 1px dashed rgba(251, 191, 36, 0.4);
-    border-radius: var(--radius-sm);
-    padding: 0.6rem 0.8rem;
-    margin-top: 0.75rem;
+  @media (max-width: 600px) {
+    .skills-grid { grid-template-columns: 1fr; }
   }
 
   @media print {
+    @page { margin: 14mm 16mm; }
     .toolbar { display: none; }
-    body { background: #fff; color: #111827; }
+    body { background: #fff; color: #111827; font-size: 10.5pt; line-height: 1.45; }
     .sheet { padding: 0; max-width: 100%; }
-    h2.section-label { color: #111827; }
+    header.head { padding-bottom: 1rem; margin-bottom: 1.25rem; border-color: #D1D5DB; }
+    section { margin-bottom: 1.25rem; }
+    h2.section-label { color: #111827; margin-bottom: 0.5rem; }
+    .title strong { color: #C2410C; }
     .summary, .entry p, .entry ul, .skills-grid p, .contact-row { color: #374151; }
-    .entry-meta, .contact-row a { color: #4B5563; }
+    .entry code, .skills-grid h3 { color: #111827; }
+    .entry-meta, .contact-row a, .entry .tags { color: #4B5563; }
     .contact-row a { border-color: #D1D5DB; }
+    .entry { margin-bottom: 0.75rem; }
     header.head, .entry { break-inside: avoid; }
-    .todo { display: none; }
   }
 </style>
 </head>
@@ -147,7 +150,7 @@
   <main class="sheet">
     <header class="head">
       <h1>Brian Gachau Thuo</h1>
-      <p class="title">IT Operations &amp; Systems Automation · Nairobi, Kenya</p>
+      <p class="title"><strong>Senior Rust Engineer</strong> · Systems &amp; Backend · Nairobi, Kenya</p>
       <div class="contact-row">
         <a href="mailto:thuogachau@gmail.com">thuogachau@gmail.com</a>
         <a href="https://github.com/ThuoBrian" target="_blank" rel="noopener noreferrer">github.com/ThuoBrian</a>
@@ -158,21 +161,78 @@
 
     <section>
       <h2 class="section-label">Summary</h2>
-      <p class="summary">IT Operations and Systems Automation professional with 8+ years managing multi-site infrastructure, service desk operations, and IT security for international organizations. Cut IT costs 25% and sped up incident response 75% by combining Azure automation, Rust/Python tooling, and applied AI (LLMs, RAG).</p>
+      <p class="summary">Rust engineer who builds cross-platform CLIs, desktop apps and backend services, backed by 8+ years running production infrastructure for an international organization. I write Rust 2024 with typed errors (<code>thiserror</code>/<code>anyhow</code>), <code>unsafe_code = "forbid"</code>, clippy pedantic as a CI gate, and test matrices across macOS, Windows and Linux. That operations background shapes how I design: failure cases first, atomic writes, nothing that leaves a user's machine broken.</p>
+    </section>
+
+    <section>
+      <h2 class="section-label">Selected Rust Work</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title"><a href="https://github.com/ThuoBrian/lime-ad-blocker">lime-ad-blocker</a>: cross-platform hosts-file ad blocker</span>
+          <span class="entry-meta">2026</span>
+        </div>
+        <ul>
+          <li>Privilege-separated CLI: download and validation run as the normal user, and only <code>apply</code> needs root.</li>
+          <li>Writes the hosts file atomically (temp file, then rename) with a backup before every change. It retries transient Windows sharing violations and refuses symlinked hosts files, empty lists, and lists that shrank by more than half.</li>
+          <li>Uses a single <code>thiserror</code> error enum. 39 integration tests run on malformed-input fixtures, and CI runs fmt, clippy <code>-D warnings</code> and tests on macOS, Windows and Linux.</li>
+        </ul>
+        <div class="tags">Rust 2024 · clap · thiserror · ureq · GitHub Actions</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title"><a href="https://github.com/ThuoBrian/model-downloader">Model Downloader</a>: desktop app for multi-GB model files</span>
+          <span class="entry-meta">2026</span>
+        </div>
+        <ul>
+          <li>Resumable streaming downloads (<code>.part</code> files and HTTP <code>Range</code>). Files are SHA-256 verified before they're renamed into place, and re-hashing runs on <code>spawn_blocking</code> so it never blocks the tokio runtime.</li>
+          <li>Win32 and macOS code gated behind <code>cfg</code> modules. It checks drives up front (free space, FAT32's 4 GB limit) and ships as a single 8 MB binary.</li>
+        </ul>
+        <div class="tags">Rust 2024 · tokio · reqwest · egui · sha2 · windows-sys</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title"><a href="https://github.com/ThuoBrian/Laptop_Inventory_CLI">Enterprise Asset Management Platform</a></span>
+          <span class="entry-meta">2025</span>
+        </div>
+        <ul>
+          <li>Rust REST API and HTMX dashboard that replaced manual spreadsheets with an auditable, multi-site asset system, improving tracking accuracy 90% and cutting audit prep from days to hours.</li>
+          <li>Race-safe state changes using guarded <code>UPDATE … WHERE status = … RETURNING</code>, and transactional user deletion that rolls back on drop. Errors map directly to HTTP status codes.</li>
+        </ul>
+        <div class="tags">Rust · Actix-web · SQLx · PostgreSQL · HTMX</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title"><a href="https://github.com/ThuoBrian/pr-context-builder">PR Context Builder</a>: review-briefing CLI</span>
+          <span class="entry-meta">2026</span>
+        </div>
+        <p>Reads repositories in-process with <code>git2</code> and runs rule-based detection of migrations, config changes and test gaps. A pluggable <code>LlmBackend</code> trait (OpenAI-compatible or local Ollama) returns output deserialized into a typed schema.</p>
+        <div class="tags">Rust 2024 · git2 · tokio · serde · tracing</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title"><a href="https://github.com/ThuoBrian/Log_File_Parser">Log File Parser &amp; Monitoring Utility</a></span>
+        </div>
+        <p>Rust syslog parser that detects error patterns and generates automated incident alerts, cutting log analysis time 70%.</p>
+      </div>
     </section>
 
     <section>
       <h2 class="section-label">Experience</h2>
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Innovations for Poverty Action (IPA) — Technology Associate</span>
+          <span class="entry-title">Innovations for Poverty Action (IPA): Technology Associate</span>
           <span class="entry-meta">Apr 2022 – Present</span>
         </div>
-        <p>Runs IT operations, security, and automation across 200+ endpoints and multiple sites. Cut IT spend 25% by renegotiating vendor contracts, cut MTTR 35% by building automated monitoring and incident-response workflows, and piloted a local LLM + RAG IT-support chatbot that reduced Level 1 ticket load 20%.</p>
+        <p>Runs IT operations, security, and automation across 200+ endpoints and multiple sites, and builds in-house Rust and Python tooling. Cut IT spend 25% by renegotiating vendor contracts, cut MTTR 35% with automated monitoring and incident-response workflows, and piloted a local LLM + RAG IT-support chatbot that reduced Level 1 ticket load 20%.</p>
       </div>
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Innovations for Poverty Action (IPA) — Technology Assistant</span>
+          <span class="entry-title">Innovations for Poverty Action (IPA): Technology Assistant</span>
           <span class="entry-meta">Jul 2018 – Feb 2022</span>
         </div>
         <p>Managed IT for distributed field offices in Busia, Kenya. Cut service desk response time 75% by redesigning escalation and ticket routing, and built a custom SQL-based inventory system reaching 100% asset audit compliance.</p>
@@ -180,38 +240,12 @@
     </section>
 
     <section>
-      <h2 class="section-label">Selected Projects</h2>
-
+      <h2 class="section-label">Also Built</h2>
       <div class="entry">
         <div class="entry-head">
           <span class="entry-title">AI Service Desk Assistant</span>
         </div>
-        <p>Self-hosted RAG chatbot (Ollama + ChromaDB + FastAPI) answering common L1 IT questions with sub-2-second responses, removing external AI dependency and keeping organizational data on-premise.</p>
-        <div class="tags">Python · FastAPI · Ollama · ChromaDB · RAG</div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Enterprise Asset Management Platform</span>
-        </div>
-        <p>Concurrent Rust REST API and CLI replacing manual spreadsheet processes with an auditable, multi-site asset system, improving tracking accuracy 90% and cutting audit prep from days to hours.</p>
-        <div class="tags">Rust · Actix-web · SQLx · PostgreSQL</div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Log File Parser &amp; Monitoring Utility</span>
-        </div>
-        <p>Rust-based syslog parser detecting error patterns in real time and generating automated incident alerts, cutting log analysis time 70%.</p>
-        <div class="tags">Rust · Syslog · Log Analysis</div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Kenya Wealth AI Agent</span>
-        </div>
-        <p>AI-powered financial guidance prototype combining LLM reasoning with Kenya-specific financial and regulatory context for personalized investment and savings advice.</p>
-        <div class="tags">Python · LLM Integration · Prompt Engineering</div>
+        <p>Self-hosted RAG chatbot (Ollama, ChromaDB, FastAPI) answering common L1 IT questions with sub-2-second responses, keeping organizational data on-premises.</p>
       </div>
     </section>
 
@@ -219,16 +253,16 @@
       <h2 class="section-label">Skills</h2>
       <div class="skills-grid">
         <div>
-          <h3>Languages</h3>
-          <p>Rust, Python, SQL, Bash, PowerShell</p>
+          <h3>Rust ecosystem</h3>
+          <p>tokio, axum, actix-web, reqwest, SQLx, rusqlite, serde, clap, ratatui, egui, thiserror, anyhow, rayon</p>
         </div>
         <div>
-          <h3>Cloud &amp; Infra</h3>
-          <p>Azure, Docker, Terraform, CI/CD, Active Directory</p>
+          <h3>Systems &amp; infra</h3>
+          <p>Linux, Windows, macOS, GitHub Actions, Docker, Azure, Terraform, PostgreSQL, SQLite, Active Directory</p>
         </div>
         <div>
-          <h3>AI &amp; Data</h3>
-          <p>LLMs, RAG, ChromaDB, PostgreSQL, Ollama, MCP</p>
+          <h3>Also fluent</h3>
+          <p>Python, SQL, Bash, PowerShell; LLMs, RAG, Ollama, ChromaDB, MCP</p>
         </div>
       </div>
     </section>
